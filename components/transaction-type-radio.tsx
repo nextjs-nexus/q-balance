@@ -1,8 +1,8 @@
 
-const TransactionTypeRadio = ({ type, onChange }: {
+export default function TransactionTypeRadio({ type, onChange }: {
     type: string;
     onChange: (type: string) => void;
-}) => {
+}) {
 
     return (
         <fieldset className="mb-4 flex flex-wrap items-center gap-4">
@@ -33,5 +33,3 @@ const TransactionTypeRadio = ({ type, onChange }: {
     );
 
 }
-
-export default TransactionTypeRadio;

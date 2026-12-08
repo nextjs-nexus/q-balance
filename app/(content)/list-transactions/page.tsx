@@ -16,7 +16,7 @@ type ArrayOfObjectsTransactions = {
   price: number;
 }[];
 
-const ListTransactions = async ( {searchParams}: { searchParams: Promise<{date_from: string, date_to: string, category_id:string, type:string}>} ) => {
+export default async function ListTransactions( {searchParams}: { searchParams: Promise<{date_from: string, date_to: string, category_id:string, type:string}>} ) {
 
     const {date_from, date_to, category_id, type} = await searchParams;
 
@@ -92,5 +92,3 @@ const ListTransactions = async ( {searchParams}: { searchParams: Promise<{date_f
     );
 
 }
-
-export default ListTransactions;

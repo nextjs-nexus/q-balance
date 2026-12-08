@@ -14,7 +14,7 @@ type ArrayOfObjects = {
   comments: string;
 }[];
 
-const EditExpensePage = async ( {params}: { params: Promise<{id:string}>} ) => {
+export default async function EditExpensePage( {params}: { params: Promise<{id:string}>} ) {
 
   const { id } = await params;
 
@@ -57,6 +57,4 @@ const EditExpensePage = async ( {params}: { params: Promise<{id:string}>} ) => {
         </ActionForm>
     </main>
   );
-};
-
-export default EditExpensePage;
+}

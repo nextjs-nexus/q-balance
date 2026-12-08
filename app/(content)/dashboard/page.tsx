@@ -11,7 +11,7 @@ type ArrayOfObjectsTransactions = {
 }[];
 
 
-const MainPage = async ( {searchParams}: { searchParams: Promise<{date_from: string, date_to: string, period: string}>} ) => {
+export default async function MainPage( {searchParams}: { searchParams: Promise<{date_from: string, date_to: string, period: string}>} ) {
 
     let {date_from, date_to, period} = await searchParams;
 
@@ -139,5 +139,3 @@ const MainPage = async ( {searchParams}: { searchParams: Promise<{date_from: str
 		</div>
 	);
 }
-
-export default MainPage;

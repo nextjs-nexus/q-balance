@@ -17,7 +17,7 @@ type ArrayOfObjects = {
   categoryid: number;
 }[];
 
-const EditItemPage = async ( {params}: { params: Promise<{id:string}>} ) => {
+export default async function EditItemPage( {params}: { params: Promise<{id:string}>} ) {
 
   const { id } = await params;
 
@@ -63,6 +63,4 @@ const EditItemPage = async ( {params}: { params: Promise<{id:string}>} ) => {
         </ActionForm>
     </main>
   );
-};
-
-export default EditItemPage;
+}
